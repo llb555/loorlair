@@ -1,0 +1,84 @@
+{
+  "site": "loot-lair.com",
+  "guides": [
+    {
+      "slugHint": "loot-lair-one-click-genre-sampler",
+      "titleHint": "Your Next Game Is One Click Away: A Genre Sampler on Loot-lair Games",
+      "angle": "Rotate action, puzzle, eliminate, and leisure across five short sessions without installs."
+    },
+    {
+      "slugHint": "loot-lair-eliminate-combo-chains",
+      "titleHint": "Eliminate Games and Combo Chains Worth Chasing on Loot-lair Games",
+      "angle": "Jump the ladder, Hexagonal shards, and Fun Mahjong; board space and calm clears."
+    },
+    {
+      "slugHint": "loot-lair-puzzle-desk-break",
+      "titleHint": "Puzzle Picks for a Desk Break on Loot-lair Games",
+      "angle": "Sad heart Puzzle, Sudoku, and cutting jelly; pause-friendly tabs between tasks."
+    },
+    {
+      "slugHint": "loot-lair-adventure-explore-row",
+      "titleHint": "Adventure Row Highlights for Quick Exploration on Loot-lair Games",
+      "angle": "Tomb Runner, Fruit Snake, and Brick Out; short runs when you want movement over puzzles."
+    },
+    {
+      "slugHint": "loot-lair-card-solitaire-browser",
+      "titleHint": "Card and Solitaire Browser Sessions on Loot-lair Games",
+      "angle": "Solitaire Split and Monsters Alliance; patience-friendly play without accounts."
+    },
+    {
+      "slugHint": "loot-lair-editors-choice-how-we-pick",
+      "titleHint": "How Editor's Choice Articles Get Picked on Loot-lair Games",
+      "angle": "Editorial standards: on-theme guides, family-safe tone, and catalog tie-ins readers can try instantly."
+    }
+  ],
+  "industry": [
+    {
+      "slugHint": "loot-lair-curated-html5-portals",
+      "titleHint": "Curated HTML5 Portals: Why Loot-lair Games Stays Browser-First",
+      "angle": "Instant play for quick breaks and long sessions; neutral trend piece vs app-store friction."
+    },
+    {
+      "slugHint": "loot-lair-game-cdn-split",
+      "titleHint": "Main Site vs Game CDN: How Loot-lair Games Keeps Loads Fast",
+      "angle": "Portal on loot-lair.com with embeds on games.loot-lair.com; practical expectations for first load."
+    },
+    {
+      "slugHint": "loot-lair-mobile-browser-controls",
+      "titleHint": "Mobile Browser Controls: What Actually Works on Loot-lair Games",
+      "angle": "Touch targets, sideways genre rows, when to switch portrait vs landscape."
+    },
+    {
+      "slugHint": "loot-lair-scroll-rows-vs-grids",
+      "titleHint": "Scroll Rows vs Grids: How Loot-lair Games Helps You Browse Faster",
+      "angle": "Category browsing UX; find a session without endless homepage scrolling."
+    },
+    {
+      "slugHint": "loot-lair-tab-memory-hygiene",
+      "titleHint": "Too Many Tabs Open? Keep Browser Games Responsive on Loot-lair Games",
+      "angle": "Memory and tab hygiene for smoother HTML5 sessions on older laptops."
+    }
+  ],
+  "reviews": [
+    {
+      "slugHint": "loot-lair-food-lover-big-battle",
+      "titleHint": "food lover Big battle: Chaotic Kitchen Fun in a Browser Tab",
+      "angle": "Short editorial on a trending title; session length and replay hooks on Loot-lair Games."
+    },
+    {
+      "slugHint": "loot-lair-golf-garden-calm",
+      "titleHint": "Golf Garden: A Calm Browser Session Worth Revisiting on Loot-lair Games",
+      "angle": "Driving/sports mood piece; mechanics without promotional tone."
+    },
+    {
+      "slugHint": "loot-lair-skiing-challenge-winter",
+      "titleHint": "The big challenge of skiing: Winter Reflex Runs on Loot-lair Games",
+      "angle": "Action/agile crossover review; timing and one-screen play."
+    },
+    {
+      "slugHint": "loot-lair-bouncing-peas-clicker",
+      "titleHint": "Bouncing Peas: Satisfying Clicker Loops Without Leaving the Browser",
+      "angle": "Clicker category spotlight; idle taps vs active rounds on Loot-lair Games."
+    }
+  ]
+}

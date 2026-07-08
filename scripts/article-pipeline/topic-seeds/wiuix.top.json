@@ -1,0 +1,69 @@
+{
+  "site": "wiuix.top",
+  "guides": [
+    {
+      "slugHint": "wiuix-eliminate-quick-rounds",
+      "titleHint": "Eliminate Games for Five-Minute Score Runs on Wiuix Games",
+      "angle": "Spotlight Jump the ladder, Aircraft War, and Farm Lnvaders; set a stop rule after high-score chasing."
+    },
+    {
+      "slugHint": "wiuix-puzzle-lunch-tabs",
+      "titleHint": "Puzzle Tabs Worth Opening During a Lunch Break on Wiuix Games",
+      "angle": "Sad heart Puzzle, Sudoku, and The next number; pause-friendly sessions without installs."
+    },
+    {
+      "slugHint": "wiuix-agile-reflex-picks",
+      "titleHint": "Agile Browser Picks for Quick Reflex Sessions on Wiuix Games",
+      "angle": "Build wooden tower, Slide the arrow, and together Dress up the world; one-more-try habits."
+    },
+    {
+      "slugHint": "wiuix-shared-tablet-play",
+      "titleHint": "Shared Tablet Play: Browser Games That Hand Off Cleanly on Wiuix Games",
+      "angle": "Family and shared-device tips; no accounts, no installs, instant handoff."
+    },
+    {
+      "slugHint": "wiuix-leisure-evening-calm",
+      "titleHint": "Leisure Picks for Calm Evening Play on Wiuix Games",
+      "angle": "Happy jumping frog, Break Pinata, and low-stimulation titles before sleep."
+    }
+  ],
+  "industry": [
+    {
+      "slugHint": "wiuix-html5-no-download-trend",
+      "titleHint": "Why No-Download HTML5 Still Wins Casual Traffic in 2026",
+      "angle": "Instant play on Wiuix Games vs storage-heavy apps; neutral tone."
+    },
+    {
+      "slugHint": "wiuix-mobile-browser-controls",
+      "titleHint": "Mobile Browser Controls: What Actually Works for HTML5 Play",
+      "angle": "Touch targets, landscape vs portrait, when to switch devices on Wiuix Games."
+    },
+    {
+      "slugHint": "wiuix-game-cdn-split",
+      "titleHint": "Main Site vs Game CDN: How Wiuix Games Keeps Loads Fast",
+      "angle": "Browser-first portal with separate game embed host; practical player expectations."
+    },
+    {
+      "slugHint": "wiuix-tab-memory-tips",
+      "titleHint": "Too Many Tabs Open? Keep Browser Games Responsive on Wiuix Games",
+      "angle": "Memory and tab hygiene for smoother HTML5 sessions."
+    }
+  ],
+  "reviews": [
+    {
+      "slugHint": "wiuix-food-lover-big-battle",
+      "titleHint": "food lover Big battle: Chaotic Kitchen Fun in a Browser Tab",
+      "angle": "Short editorial on trending title; session length and replay hooks."
+    },
+    {
+      "slugHint": "wiuix-golf-garden-calm",
+      "titleHint": "Golf Garden: A Calm Browser Session Worth Revisiting on Wiuix Games",
+      "angle": "Driving/sports mood piece; mechanics without hype."
+    },
+    {
+      "slugHint": "wiuix-skiing-challenge",
+      "titleHint": "The big challenge of skiing: Winter Reflex Runs on Wiuix Games",
+      "angle": "Action/agile crossover review; timing and one-screen play."
+    }
+  ]
+}

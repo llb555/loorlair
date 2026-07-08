@@ -1,0 +1,229 @@
+/**
+ * Mobile & touch optimizations (≤768px, ≤430px narrow phones).
+ * Imported after global.css.
+ */
+
+/* —— Tablet / phone —— */
+@media (max-width: 768px) {
+  :root {
+    --page-pad-x: 12px;
+    --section-gap: 18px;
+    --touch-target-min: 44px;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    -webkit-tap-highlight-color: rgba(var(--loot-green-rgb), 0.25);
+  }
+
+  button,
+  a,
+  [role='button'] {
+    touch-action: manipulation;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+
+  .page-content {
+    padding-left: max(var(--page-pad-x), env(safe-area-inset-left, 0px));
+    padding-right: max(var(--page-pad-x), env(safe-area-inset-right, 0px));
+    padding-bottom: max(28px, env(safe-area-inset-bottom, 0px));
+  }
+
+  /* Pages with fixed site header */
+  .games-page,
+  .articles-page,
+  .search-page,
+  .article-detail-page,
+  .legal-page,
+  .not-found-page {
+    padding-top: calc(var(--header-h-mobile) + var(--safe-top));
+    padding-bottom: var(--safe-bottom);
+  }
+
+  .search-page {
+    overflow-x: clip;
+  }
+
+  .articles-page .articles-main {
+    padding-top: 8px;
+    padding-bottom: max(32px, env(safe-area-inset-bottom, 0px));
+  }
+
+  .articles-page .articles-toolbar {
+    margin-bottom: 16px;
+  }
+
+  .articles-page .articles-list {
+    gap: 12px;
+  }
+
+  .search-page .search-main {
+    padding-top: 8px;
+    padding-bottom: max(32px, env(safe-area-inset-bottom, 0px));
+  }
+
+  .search-page .results-grid {
+    gap: 10px;
+  }
+
+  .not-found-page .not-found-main {
+    padding-top: 24px;
+    padding-bottom: max(32px, env(safe-area-inset-bottom, 0px));
+  }
+
+  .app-footer {
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-bottom: max(28px, env(safe-area-inset-bottom, 0px));
+  }
+
+  .app-footer .footer-links a {
+    font-size: 14px;
+  }
+
+  .app-footer .copyright {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .share-actions.compact .share-trigger {
+    width: var(--touch-target-min);
+    height: var(--touch-target-min);
+  }
+
+  .articles-page .search-clear {
+    min-width: var(--touch-target-min);
+    min-height: var(--touch-target-min);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* —— Small phones —— */
+@media (max-width: 430px) {
+  :root {
+    --page-pad-x: 12px;
+    --header-h-mobile: 56px;
+    --section-gap: 16px;
+  }
+
+  .site-header .header-mobile .top {
+    height: var(--header-h-mobile);
+    gap: 8px;
+  }
+
+  .site-header .logo-img.mobile {
+    height: 42px;
+    max-width: min(190px, 62vw);
+  }
+
+  .site-header .search-trigger {
+    width: 42px;
+    height: 42px;
+  }
+
+  .site-header .icon-btn {
+    min-width: var(--touch-target-min);
+    min-height: var(--touch-target-min);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .share-actions.compact .share-trigger {
+    width: 38px;
+    height: 38px;
+  }
+
+  .share-actions.compact .share-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .game-detail-page .detail-header {
+    min-height: calc(var(--header-h-mobile) + var(--safe-top));
+    padding-top: calc(8px + var(--safe-top));
+    padding-bottom: 8px;
+    padding-left: max(48px, calc(12px + env(safe-area-inset-left, 0px)));
+    padding-right: max(48px, calc(12px + env(safe-area-inset-right, 0px)));
+  }
+
+  .game-detail-page .back-btn {
+    left: max(8px, env(safe-area-inset-left, 0px));
+    min-width: var(--touch-target-min);
+    min-height: var(--touch-target-min);
+    justify-content: center;
+  }
+
+  .game-detail-page .header-share {
+    right: max(8px, env(safe-area-inset-right, 0px));
+  }
+
+  .game-detail-page .header-title {
+    font-size: 17px;
+    max-width: calc(100% - 96px);
+  }
+
+  .article-detail-page .article-title {
+    font-size: 24px;
+  }
+
+  .article-detail-page .article-meta-row {
+    gap: 8px;
+  }
+
+  .legal-page .legal-title {
+    font-size: 26px;
+  }
+}
+
+/* Game detail (no site navbar) */
+@media (max-width: 768px) {
+  .game-detail-page .detail-header {
+    padding-top: calc(10px + var(--safe-top));
+    padding-left: max(52px, calc(12px + env(safe-area-inset-left, 0px)));
+    padding-right: max(52px, calc(12px + env(safe-area-inset-right, 0px)));
+  }
+
+  .game-detail-page .back-btn {
+    left: max(10px, env(safe-area-inset-left, 0px));
+    min-width: var(--touch-target-min);
+    min-height: var(--touch-target-min);
+  }
+
+  .game-detail-page .header-share {
+    right: max(10px, env(safe-area-inset-right, 0px));
+  }
+
+  .game-detail-page .detail-body.page-content {
+    padding-top: 4px;
+    padding-bottom: max(32px, env(safe-area-inset-bottom, 0px));
+  }
+
+  .game-detail-page .related-grid {
+    gap: 10px;
+  }
+}
+
+/* Horizontal scroll rows */
+@media (max-width: 768px) {
+  .sidebar-list,
+  .carousel-viewport {
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+  }
+
+  .trending-grid {
+    gap: 8px 6px;
+  }
+}

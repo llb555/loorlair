@@ -1,0 +1,64 @@
+{
+  "site": "playgoha.com",
+  "guides": [
+    {
+      "slugHint": "playgoha-jump-ladder-high-score",
+      "titleHint": "How to Push Your High Score in Jump the Ladder on Playgoha Games",
+      "angle": "Timing beats speed; desktop and phone controls; real habits that help."
+    },
+    {
+      "slugHint": "playgoha-five-minute-office-break",
+      "titleHint": "Eight Quick Browser Games for a Five-Minute Office Break on Playgoha Games",
+      "angle": "No install, fast load; practical list from the catalog."
+    },
+    {
+      "slugHint": "playgoha-eliminate-category-starter",
+      "titleHint": "New to Eliminate Games on Playgoha Games? Start Here",
+      "angle": "Genre primer with 4–5 real eliminate titles from the site."
+    },
+    {
+      "slugHint": "playgoha-puzzle-desk-reset",
+      "titleHint": "Puzzle Games as a Desk Reset on Playgoha Games",
+      "angle": "When to switch from action to puzzle between tasks."
+    },
+    {
+      "slugHint": "playgoha-phone-landscape-tips",
+      "titleHint": "Phone Landscape Mode for Browser Games on Playgoha Games",
+      "angle": "When rotating helps controls; when it does not."
+    }
+  ],
+  "industry": [
+    {
+      "slugHint": "playgoha-html5-growth-2026",
+      "titleHint": "Why Free HTML5 Browser Games Keep Growing on Playgoha Games in 2026",
+      "angle": "No install, genre mix, instant play trends."
+    },
+    {
+      "slugHint": "playgoha-browser-vs-mobile-app",
+      "titleHint": "Browser Games vs Mobile Apps: An Honest Split for Playgoha Games Players",
+      "angle": "Storage, permissions, switching cost; when the tab wins."
+    },
+    {
+      "slugHint": "playgoha-cache-second-load",
+      "titleHint": "Why the Second Load Feels Faster on Playgoha Games",
+      "angle": "Browser cache explained for casual players."
+    },
+    {
+      "slugHint": "playgoha-cross-browser-check",
+      "titleHint": "Chrome, Safari, Firefox: Quick Cross-Browser Checks for HTML5 Play",
+      "angle": "Simple compatibility habits before blaming the game."
+    }
+  ],
+  "reviews": [
+    {
+      "slugHint": "playgoha-food-lover-battle-tips",
+      "titleHint": "food lover Big battle: Center Control Tips for Knockout Rounds",
+      "angle": "Multiplayer-style knockout tips; stay family-safe tone."
+    },
+    {
+      "slugHint": "playgoha-golf-garden-session",
+      "titleHint": "Golf Garden: A Short Featured-Game Session on Playgoha Games",
+      "angle": "Featured title editorial; who should bookmark it."
+    }
+  ]
+}

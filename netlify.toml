@@ -1,0 +1,9 @@
+# Netlify — SPA fallback only when no static file matches (sitemap.xml, robots.txt, etc. stay served as files).
+[build]
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = false

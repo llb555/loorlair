@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-06-26T00:49:48.258Z",
+  "siteName": "Loot-lair Games",
+  "siteDomain": "loot-lair.com",
+  "guideCtaHeading": "Try it on Loot-lair Games today",
+  "topic": {
+    "date": "2026-06-26",
+    "category": "guides",
+    "slug": "loot-lair-eliminate-combo-chains-2026-06",
+    "titleHint": "Eliminate Games and Combo Chains Worth Chasing on Loot-lair Games",
+    "angle": "Jump the ladder, Hexagonal shards, and Fun Mahjong; board space and calm clears.",
+    "featured": false
+  },
+  "sampleGames": [
+    "Sliding wood block",
+    "Pull out bandages",
+    "Super Cowboy Run",
+    "Pilot training",
+    "3D counter-terrorism elite",
+    "Beach Soccer",
+    "Sad heart Puzzle",
+    "Ninja Assault",
+    "Succeed In Escaping",
+    "Little frog crossing the river"
+  ],
+  "usedPhotoIdCount": 53,
+  "instructions": [
+    "Write a unique article (not a template swap).",
+    "Cite only game names from sampleGames when mentioning catalog titles.",
+    "Run humanizer skill on full draft before register.",
+    "One family-safe cover (Pexels/Unsplash); photo ID must not be in usedPhotoIdCount list.",
+    "No gore, violence, porn, weapons, gambling, or shock imagery in text or images.",
+    "publishedAt and updatedAt must be 2026-06-26 (no future dates; not more than 400 days in the past).",
+    "Save humanized JSON to content/articles/queue/loot-lair-eliminate-combo-chains-2026-06.json",
+    "Then: node scripts/article-pipeline/daily-article.mjs register --slug=loot-lair-eliminate-combo-chains-2026-06"
+  ]
+}

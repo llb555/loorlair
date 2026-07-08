@@ -1,0 +1,14 @@
+{
+  "layout": "modular-js",
+  "siteName": "Loot-lair Games",
+  "siteDomain": "loot-lair.com",
+  "articlesDir": "data/articles",
+  "articlesIndex": "data/articles/index.js",
+  "categoriesFile": "data/articles/categories.js",
+  "mediaFile": "data/articles/media.js",
+  "gamesCatalog": "data/games.js",
+  "siteConfig": "src/config/site.js",
+  "contentQueueDir": "content/articles/queue",
+  "topicSeedsFile": "scripts/article-pipeline/topic-seeds.json",
+  "guideCtaHeading": "Try it on {siteName} today"
+}

@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-06-30T01:33:56.016Z",
+  "siteName": "Loot-lair Games",
+  "siteDomain": "loot-lair.com",
+  "guideCtaHeading": "Try it on Loot-lair Games today",
+  "topic": {
+    "date": "2026-06-30",
+    "category": "industry",
+    "slug": "loot-lair-mobile-browser-controls-2026-06",
+    "titleHint": "Mobile Browser Controls: What Actually Works on Loot-lair Games",
+    "angle": "Touch targets, sideways genre rows, when to switch portrait vs landscape.",
+    "featured": false
+  },
+  "sampleGames": [
+    "Excellent cut the chef",
+    "Rhino skating rink",
+    "New eggs fly high",
+    "Combined building blocks",
+    "fastest brain",
+    "Happy fishing",
+    "Chuck Chicken Magic Egg",
+    "Blackjack Vegas",
+    "food lover Big battle",
+    "Multiplier of numbers"
+  ],
+  "usedPhotoIdCount": 55,
+  "instructions": [
+    "Write a unique article (not a template swap).",
+    "Cite only game names from sampleGames when mentioning catalog titles.",
+    "Run humanizer skill on full draft before register.",
+    "One family-safe cover (Pexels/Unsplash); photo ID must not be in usedPhotoIdCount list.",
+    "No gore, violence, porn, weapons, gambling, or shock imagery in text or images.",
+    "publishedAt and updatedAt must be 2026-06-30 (no future dates; not more than 400 days in the past).",
+    "Save humanized JSON to content/articles/queue/loot-lair-mobile-browser-controls-2026-06.json",
+    "Then: node scripts/article-pipeline/daily-article.mjs register --slug=loot-lair-mobile-browser-controls-2026-06"
+  ]
+}

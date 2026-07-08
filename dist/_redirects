@@ -1,0 +1,6 @@
+# Cloudflare Pages: do NOT add `/* /index.html 200` here.
+# CF always applies _redirects even when a static file exists, which breaks
+# /sitemap.xml and /robots.txt. SPA fallback is automatic when
+# 404.html is absent (see developers.cloudflare.com/pages/configuration/serving-pages).
+#
+# Netlify / similar hosts: use netlify.toml at repo root (force=false SPA rule).

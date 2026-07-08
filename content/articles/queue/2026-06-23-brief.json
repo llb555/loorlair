@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-06-23T10:15:02.737Z",
+  "siteName": "Loot-lair Games",
+  "siteDomain": "loot-lair.com",
+  "guideCtaHeading": "Try it on Loot-lair Games today",
+  "topic": {
+    "date": "2026-06-23",
+    "category": "reviews",
+    "slug": "loot-lair-golf-garden-calm-2026-06",
+    "titleHint": "Golf Garden: A Calm Browser Session Worth Revisiting on Loot-lair Games",
+    "angle": "Driving/sports mood piece; mechanics without promotional tone.",
+    "featured": false
+  },
+  "sampleGames": [
+    "Cool running adventure",
+    "Dora fishing",
+    "Monsters Alliance",
+    "Let yourself have a villa",
+    "Pick up the money",
+    "Two-color ball",
+    "Pirate legend",
+    "Balloon Crack! Crack! Crack!",
+    "Arithmetical elimination",
+    "Jump the ladder"
+  ],
+  "usedPhotoIdCount": 52,
+  "instructions": [
+    "Write a unique article (not a template swap).",
+    "Cite only game names from sampleGames when mentioning catalog titles.",
+    "Run humanizer skill on full draft before register.",
+    "One family-safe cover (Pexels/Unsplash); photo ID must not be in usedPhotoIdCount list.",
+    "No gore, violence, porn, weapons, gambling, or shock imagery in text or images.",
+    "publishedAt and updatedAt must be 2026-06-23 (no future dates; not more than 400 days in the past).",
+    "Save humanized JSON to content/articles/queue/loot-lair-golf-garden-calm-2026-06.json",
+    "Then: node scripts/article-pipeline/daily-article.mjs register --slug=loot-lair-golf-garden-calm-2026-06"
+  ]
+}

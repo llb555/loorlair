@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-06-16T09:29:46.608Z",
+  "siteName": "Loot-lair Games",
+  "siteDomain": "loot-lair.com",
+  "guideCtaHeading": "Try it on Loot-lair Games today",
+  "topic": {
+    "date": "2026-06-16",
+    "category": "guides",
+    "slug": "loot-lair-adventure-explore-row-2026-06",
+    "titleHint": "Adventure Row Highlights for Quick Exploration on Loot-lair Games",
+    "angle": "Tomb Runner, Fruit Snake, and Brick Out; short runs when you want movement over puzzles.",
+    "featured": false
+  },
+  "sampleGames": [
+    "Adorable water thief",
+    "3D counter-terrorism elite",
+    "New eggs fly high",
+    "Stick Soldier",
+    "Collect clothes",
+    "Arithmetical elimination",
+    "Build wooden tower",
+    "generation of boxing king",
+    "Monsters Alliance",
+    "Defensive fighting"
+  ],
+  "usedPhotoIdCount": 50,
+  "instructions": [
+    "Write a unique article (not a template swap).",
+    "Cite only game names from sampleGames when mentioning catalog titles.",
+    "Run humanizer skill on full draft before register.",
+    "One family-safe cover (Pexels/Unsplash); photo ID must not be in usedPhotoIdCount list.",
+    "No gore, violence, porn, weapons, gambling, or shock imagery in text or images.",
+    "publishedAt and updatedAt must be 2026-06-16 (no future dates; not more than 400 days in the past).",
+    "Save humanized JSON to content/articles/queue/loot-lair-adventure-explore-row-2026-06.json",
+    "Then: node scripts/article-pipeline/daily-article.mjs register --slug=loot-lair-adventure-explore-row-2026-06"
+  ]
+}

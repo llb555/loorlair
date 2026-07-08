@@ -1,0 +1,64 @@
+{
+  "site": "sodaola.top",
+  "guides": [
+    {
+      "slugHint": "sodaola-coffee-break-eight",
+      "titleHint": "Eight Browser Games for a Real Coffee Break on Sodaola Games",
+      "angle": "Under-ten-second to gameplay; meeting-gap friendly picks."
+    },
+    {
+      "slugHint": "sodaola-how-we-test-games",
+      "titleHint": "How We Test Games Before Featuring Them on Sodaola Games",
+      "angle": "Load time, controls, clarity, stability, audience fit — editorial transparency."
+    },
+    {
+      "slugHint": "sodaola-trending-picks-decoded",
+      "titleHint": "What Trending Right Now Actually Means on Sodaola Games",
+      "angle": "Explain trending block; how to use it without endless scrolling."
+    },
+    {
+      "slugHint": "sodaola-puzzle-morning-routine",
+      "titleHint": "Morning Puzzle Tabs on Sodaola Games Before Work Starts",
+      "angle": "Single puzzle round as a focus ritual."
+    },
+    {
+      "slugHint": "sodaola-casual-no-account",
+      "titleHint": "No Account, No Install: Casual Play on Sodaola Games Explained",
+      "angle": "Why instant open matters on shared work laptops."
+    }
+  ],
+  "industry": [
+    {
+      "slugHint": "sodaola-tab-still-wins-2026",
+      "titleHint": "Browser Games in 2026: The Tab Still Wins on Sodaola Games",
+      "angle": "Instant play, small footprint, wide genre shelf."
+    },
+    {
+      "slugHint": "sodaola-tabs-vs-installed-apps",
+      "titleHint": "Browser Tabs vs Installed Apps: An Honest Split for Sodaola Games",
+      "angle": "Storage and permissions compared without picking a permanent winner."
+    },
+    {
+      "slugHint": "sodaola-html5-load-budget",
+      "titleHint": "The Load Budget: How Long Should a Browser Game Take to Start?",
+      "angle": "Player expectations and when to try another title."
+    },
+    {
+      "slugHint": "sodaola-southeast-asia-mobile",
+      "titleHint": "Mobile HTML5 Play in Spotty Networks: Practical Sodaola Games Tips",
+      "angle": "Data-saving habits and lightweight genre picks."
+    }
+  ],
+  "reviews": [
+    {
+      "slugHint": "sodaola-hexagonal-shards-review",
+      "titleHint": "Hexagonal shards: Shape-Matching Calm on Sodaola Games",
+      "angle": "Puzzle editorial; one-mechanic depth."
+    },
+    {
+      "slugHint": "sodaola-fun-mahjong-session",
+      "titleHint": "Fun Mahjong: A Slow Browser Session Worth Bookmarking on Sodaola Games",
+      "angle": "Casual mahjong mood piece."
+    }
+  ]
+}

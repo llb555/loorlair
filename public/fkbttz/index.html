@@ -1,0 +1,111 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="Startan">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="format-detection" content="telephone=no">
+    <title>Crazy ice bucket about</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/zepto.js" ></script>
+</head>
+<body>
+    <div class="container">
+        <div class="start page">
+            <div class="slogan">
+                <p>Not happy！</p>
+                <p>Ice bucket about</p>
+            </div>
+            <div class="bucket-wr">
+                <div class="bucket"></div>
+                <div class="ice-bundle"></div>
+                <div class="waterlogging"></div>
+            </div>
+            <div class="button-wr">
+                <button id="begin"></button>
+                <div class="star bling"></div>
+                <div class="star bling"></div>
+            </div>
+        </div>
+        <div class="game page">
+            <div class="timer">
+                <span>51</span>
+            </div>
+            <div class="perf score">
+                <span>51</span>
+            </div>
+            <div class="hand">
+                <div class="water-wr">
+                    <div class="water"></div>
+                </div>
+            </div>
+            <div class="man"></div>
+            <button id="pour"></button>
+        </div>
+        <div class="end page">
+            <div class="result-plate">
+                <p class="result score">I was actually doused<span> 34 </span>tons of water！！</p>
+                <div class="button-wr clearfix">
+                    <button id="again"></button>
+                    <button id="challenge"></button>
+                </div>
+            </div>
+        </div>
+        <div class="share page">
+            <img src="img/t0104750a981787aafd.png" alt="share">
+        </div>
+    </div>
+    <div class="preload">
+        <img id="share-icon" src="img/t01c9271c30b6920dc6.png" alt="share">
+    </div>
+    <script src="js/main.js" ></script>
+  <script language=javascript>
+				
+		function goHome(){
+			window.location='';
+		}
+		function clickMore(){
+			if((window.location+"").indexOf("f=zf",1)>0){
+				window.location = "";
+			 }
+			 else{
+				goHome();
+			 }
+		}
+		function dp_share(){
+
+		}
+		function dp_Ranking(){
+			window.location='';
+		}
+
+		function showAd(){
+		}
+		function hideAd(){
+		}
+		</script>
+		<div id=share style="display: none">
+			<img width=100% src="share.png"
+				style="position: fixed; z-index: 9999; top: 0; left: 0; display: "
+				ontouchstart="document.getElementById('share').style.display='none';" />
+		</div>
+		<div style="display: none;">
+			<script type="text/javascript">
+            // var myData = { gameid: "fkbttz" };
+			//  var domain = ["oixm.cn", "hiemma.cn", "peagame.net"][parseInt(Math.random() * 3)];
+			window.shareData.timeLineLink = "";
+			function dp_submitScore(score){
+				// myData.score = score;
+				// myData.scoreName ="Was drenched"+score+"tons";
+
+			}
+			function onShareComplete(res) {
+
+	        }
+			</script>
+			<div style="display: none;"></div>
+</body>
+</html>

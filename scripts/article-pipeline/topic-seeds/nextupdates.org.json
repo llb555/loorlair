@@ -1,0 +1,89 @@
+{
+  "site": "nextupdates.org",
+  "guides": [
+    {
+      "slugHint": "nextupdates-eliminate-row-picks",
+      "titleHint": "Eliminate Row Highlights for Quick Score Runs on Nextupdates Games",
+      "angle": "Jump the ladder, Aircraft War, and Farm Lnvaders; five-minute sessions with a stop rule."
+    },
+    {
+      "slugHint": "nextupdates-puzzle-desk-break",
+      "titleHint": "Puzzle Picks for a Desk Break on Nextupdates Games",
+      "angle": "Sad heart Puzzle, Sudoku, and The next number; pause-friendly tabs between tasks."
+    },
+    {
+      "slugHint": "nextupdates-agile-reflex-picks",
+      "titleHint": "Agile Browser Picks for Quick Reflex Sessions on Nextupdates Games",
+      "angle": "Build wooden tower, Slide the arrow, and together Dress up the world; one-more-try habits."
+    },
+    {
+      "slugHint": "nextupdates-shared-tablet-play",
+      "titleHint": "Shared Tablet Play: Browser Games That Hand Off Cleanly on Nextupdates Games",
+      "angle": "Family and shared-device tips; no accounts, no installs, instant handoff."
+    },
+    {
+      "slugHint": "nextupdates-leisure-evening-calm",
+      "titleHint": "Leisure Picks for Calm Evening Play on Nextupdates Games",
+      "angle": "Happy jumping frog, Break Pinata, and Romance in Rome; low-stimulation titles before sleep."
+    },
+    {
+      "slugHint": "nextupdates-editors-choice-how-we-pick",
+      "titleHint": "How Editor's Choice Articles Get Picked on Nextupdates Games",
+      "angle": "Editorial standards: on-theme guides, family-safe tone, and catalog tie-ins readers can try instantly."
+    }
+  ],
+  "industry": [
+    {
+      "slugHint": "nextupdates-mini-games-vs-short-video",
+      "titleHint": "Mini-Games vs Short Videos: Active Rest vs Passive Scrolling",
+      "angle": "Why a browser round beats doom-scrolling during a real break; neutral tone for nextupdates.org."
+    },
+    {
+      "slugHint": "nextupdates-curated-html5-portals",
+      "titleHint": "Curated HTML5 Portals: Why Nextupdates Games Stays Browser-First",
+      "angle": "Instant play for quick breaks and long sessions; neutral trend piece vs app-store friction."
+    },
+    {
+      "slugHint": "nextupdates-game-cdn-split",
+      "titleHint": "Main Site vs Game CDN: How Nextupdates Games Keeps Loads Fast",
+      "angle": "Portal on nextupdates.org with embeds on games.nextupdates.org; practical expectations for first load."
+    },
+    {
+      "slugHint": "nextupdates-mobile-browser-controls",
+      "titleHint": "Mobile Browser Controls: What Actually Works on Nextupdates Games",
+      "angle": "Touch targets, sideways genre rows, when to switch portrait vs landscape."
+    },
+    {
+      "slugHint": "nextupdates-tab-memory-hygiene",
+      "titleHint": "Too Many Tabs Open? Keep Browser Games Responsive on Nextupdates Games",
+      "angle": "Memory and tab hygiene for smoother HTML5 sessions on older laptops."
+    },
+    {
+      "slugHint": "nextupdates-healing-games-low-stakes",
+      "titleHint": "Healing Games: Low Stakes, Real Relief on Nextupdates Games",
+      "angle": "Calm pacing and gentle feedback; emotional value without hype or gambling angles."
+    }
+  ],
+  "reviews": [
+    {
+      "slugHint": "nextupdates-food-lover-big-battle",
+      "titleHint": "food lover Big battle: Chaotic Kitchen Fun in a Browser Tab",
+      "angle": "Short editorial on trending title; session length and replay hooks on Nextupdates Games."
+    },
+    {
+      "slugHint": "nextupdates-golf-garden-calm",
+      "titleHint": "Golf Garden: A Calm Browser Session Worth Revisiting on Nextupdates Games",
+      "angle": "Driving/sports mood piece; mechanics without promotional tone."
+    },
+    {
+      "slugHint": "nextupdates-skiing-challenge-winter",
+      "titleHint": "The big challenge of skiing: Winter Reflex Runs on Nextupdates Games",
+      "angle": "Action/agile crossover review; timing and one-screen play."
+    },
+    {
+      "slugHint": "nextupdates-bouncing-peas-clicker",
+      "titleHint": "Bouncing Peas: Satisfying Clicker Loops Without Leaving the Browser",
+      "angle": "Clicker category spotlight; idle taps vs active rounds on Nextupdates Games."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "site": "pokesjoy.com",
+  "guides": [
+    {
+      "slugHint": "pokesjoy-trending-row-picks",
+      "titleHint": "Trending Now on Pokesjoy Games: What the Row Is Actually Good For",
+      "angle": "Spotlight food lover Big battle, Golf Garden, and Fun Mahjong; short sessions and when to stop chasing scores."
+    },
+    {
+      "slugHint": "pokesjoy-eliminate-board-breathing",
+      "titleHint": "Eliminate Games That Keep the Board Breathing on Pokesjoy Games",
+      "angle": "Jump the ladder, Aircraft War, and Farm Lnvaders; space management and combo timing without install friction."
+    },
+    {
+      "slugHint": "pokesjoy-puzzle-lunch-break",
+      "titleHint": "Puzzle Tabs Worth Opening During a Lunch Break on Pokesjoy Games",
+      "angle": "Sad heart Puzzle, Sudoku, and The next number; pause-friendly browser play."
+    },
+    {
+      "slugHint": "pokesjoy-agile-reflex-sessions",
+      "titleHint": "Agile Browser Picks for Quick Reflex Sessions on Pokesjoy Games",
+      "angle": "Build wooden tower, Slide the arrow, and together Dress up the world; one-more-try habits on mobile or desktop."
+    },
+    {
+      "slugHint": "pokesjoy-leisure-evening-wind-down",
+      "titleHint": "Leisure Picks for Calm Evening Play on Pokesjoy Games",
+      "angle": "Happy jumping frog, Break Pinata, and Meow meow yoga; low-stimulation titles before sleep."
+    },
+    {
+      "slugHint": "pokesjoy-editors-choice-how-we-pick",
+      "titleHint": "How Editor's Choice Articles Get Picked on Pokesjoy Games",
+      "angle": "Editorial standards: on-theme guides, family-safe tone, and catalog tie-ins readers can try instantly."
+    }
+  ],
+  "industry": [
+    {
+      "slugHint": "pokesjoy-instant-play-2026",
+      "titleHint": "Browser Games in 2026: Why Instant Play Still Wins on Pokesjoy Games",
+      "angle": "No-download HTML5 vs storage-heavy apps; neutral trend piece for casual players."
+    },
+    {
+      "slugHint": "pokesjoy-game-cdn-split",
+      "titleHint": "Main Site vs Game CDN: How Pokesjoy Games Keeps Loads Fast",
+      "angle": "Portal on pokesjoy.com with embeds on games.pokesjoy.com; practical expectations for first load."
+    },
+    {
+      "slugHint": "pokesjoy-mobile-browser-controls",
+      "titleHint": "Mobile Browser Controls: What Actually Works for HTML5 on Pokesjoy Games",
+      "angle": "Touch targets, portrait vs landscape, when to switch devices mid-session."
+    },
+    {
+      "slugHint": "pokesjoy-healing-games-low-stakes",
+      "titleHint": "Healing Games: Low Stakes, Real Relief on Pokesjoy Games",
+      "angle": "Calm pacing and gentle feedback; emotional value without hype or gambling angles."
+    },
+    {
+      "slugHint": "pokesjoy-tab-memory-hygiene",
+      "titleHint": "Too Many Tabs Open? Keep Browser Games Responsive on Pokesjoy Games",
+      "angle": "Memory and tab hygiene for smoother HTML5 sessions on older laptops."
+    }
+  ],
+  "reviews": [
+    {
+      "slugHint": "pokesjoy-food-lover-big-battle",
+      "titleHint": "food lover Big battle: Chaotic Kitchen Fun in a Browser Tab",
+      "angle": "Short editorial on a trending title; session length and replay hooks on Pokesjoy Games."
+    },
+    {
+      "slugHint": "pokesjoy-golf-garden-calm",
+      "titleHint": "Golf Garden: A Calm Browser Session Worth Revisiting on Pokesjoy Games",
+      "angle": "Driving/sports mood piece; mechanics without promotional tone."
+    },
+    {
+      "slugHint": "pokesjoy-skiing-challenge-winter",
+      "titleHint": "The big challenge of skiing: Winter Reflex Runs on Pokesjoy Games",
+      "angle": "Action/agile crossover review; timing and one-screen play."
+    },
+    {
+      "slugHint": "pokesjoy-bouncing-peas-clicker",
+      "titleHint": "Bouncing Peas: Satisfying Clicker Loops Without Leaving the Browser",
+      "angle": "Clicker category spotlight; idle taps vs active rounds."
+    }
+  ]
+}

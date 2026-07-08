@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Close to 10</title>
+    <meta content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=0,minimal-ui" name="viewport">
+    <meta content="”telephone=no,email=no”" name="”format-detection”">
+    <link rel="shortcut icon" href="res/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon-precomposed" href="res/weixin_icon.jpg">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="full-screen" content="yes">
+    <meta name="screen-orientation" content="portrait">
+    <meta name="x5-fullscreen" content="true">
+    <meta name="360-fullscreen" content="true">
+    <style>
+        body, canvas, div {
+            -moz-user-select: none;
+            -webkit-user-select: none;
+            -ms-user-select: none;
+            -khtml-user-select: none;
+            -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+            font-family: "Helvetica Neue";
+            font-color: #a67471;
+            color: #a67471;
+        }
+
+        .container {
+            margin: 0px auto;
+            max-width: 800px;
+        }
+
+        .share {
+            width: 240px;
+            padding: 10px;
+        }
+
+        .maskBanner {
+            width: 100%;
+            display: none;
+            background-color: #FFFFFF;
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            z-index: 1000;
+        }
+
+        .maskFull {
+            width: 100%;
+            height: 100%;
+            display: none;
+            background-color: rgba(0, 0, 0, 0.85);
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            z-index: 999;
+        }
+
+        .shareButton {
+            padding: 2px;
+        }
+
+        .title {
+            font-size: 1em;
+            padding: 0px;
+            margin: 0px;
+            margin-top: 10px;
+            color: #FFFFFF;
+            font-weight: bold;
+        }
+
+        .container > .content {
+            margin: 0px 1px;
+        }
+
+        .center {
+            margin: 0px auto;
+            text-align: center;
+        }
+
+        .left {
+            padding: 30px 0px;
+            width: 48%;
+            float: left;
+        }
+
+        .right {
+            padding: 30px 0px;
+            width: 48%;
+            height: 100px;
+            float: right;
+        }
+
+        .downloadButton {
+            width: 100%;
+            max-width: 400px;
+            margin-bottom: 10px;
+        }
+
+        .seperator {
+            height: 1px;
+            width: 100%;
+            background: #a67471;
+            overflow: hidden;
+            margin: 30px 0px;
+        }
+
+        .downloadLink {
+            color: #a67471;
+            font-weight: bold;
+            padding: 10px;
+        }
+
+        .normalLink {
+            color: #a67471;
+        }
+
+        .footer > p {
+            margin: 5px;
+        }
+
+        .footer {
+            padding-bottom: 100px;
+        }
+
+        #imgMessage {
+            position: absolute;
+            top: 0px;
+            right: 0px;
+        }
+
+        .btnClose {
+            position: absolute;
+            top: 0px;
+            right: 0px;
+            padding: 10px;
+        }
+    </style>
+    <script type="text/javascript" src="res/WeixinApi.js"></script>
+    <meta id="cocosMetaElement" name="viewport"
+          content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=0,minimal-ui,target-densitydpi=high-dpi">
+</head>
+<body style="padding: 0px; margin: 0px; background: rgb(255, 251, 234); border-width: 0px; border-style: initial; border-color: initial;">
+<div id="Cocos2dGameContainer"
+     style="width: 316px; height: 412.174px; margin: 0px auto; position: relative; overflow: hidden;">
+    <canvas id="gameCanvas" width="316" height="412" class="center gameCanvas" tabindex="99"
+            style="outline: none; width: 316px; height: 412.174px;"></canvas>
+</div>
+<div class="container" style="width:316px; margin:0px auto;">
+    <div>
+        <p class="content"><strong>How to play？</strong>Clicking on two adjacent squares of the same number, the square will merge and number +1 until it is merged to 10 or higher.。</p>
+    </div>
+
+</div>
+<div class="maskBanner" id="share">
+    <div class="center" style="width:240px;">
+        <p class="title" style="color:#666">share:</p>
+    </div>
+    <div class="center share">
+        <img src="res/btn_close.png" class="btnClose" onclick="hideWidget()">
+        <div class="bshare-custom icon-medium-plus">
+            <a title="分享到Facebook" class="bshare-facebook"></a>
+            <a title="分享到Twitter" class="bshare-twitter"></a>
+            <a title="分享到Google+" class="bshare-gplus" href="javascript:void(0);"></a>
+            <a title="分享到新浪微博" class="bshare-sinaminiblog"></a>
+        </div>
+    </div>
+</div>
+
+
+<div class="maskFull" id="divMessage" onclick="hideImg()">
+    <img id="imgMessage" style="max-width: 100%;">
+</div>
+
+
+<script src="game.min.js"></script>
+<div style="font-family: Helvetica; position: absolute; left: -100px; top: -100px; line-height: normal; font-size: 30px;"></div>
+<script type="text/javascript">
+
+    function openURL(url) {
+        window.open(url);
+    }
+
+    function share(msg) {
+        //if (typeof WeixinJSBridge == "undefined") {
+        //    showWidget(msg);
+        //} else {
+        showImg("res/weixin_share.png");
+        //}
+    }
+
+    function downLoad(type) {
+        //if (typeof WeixinJSBridge == "undefined") {
+        //	showWidget(msg);
+        //} else {
+        showImg("res/weixin_share.png");
+        //}
+
+    }
+
+    function showImg(path) {
+        var ele = document.getElementById("imgMessage");
+        ele.setAttribute("src", path);
+        var ele = document.getElementById("divMessage");
+        ele.setAttribute("style", "display:block;");
+    }
+
+    function hideImg() {
+        var ele = document.getElementById("divMessage");
+        ele.setAttribute("style", "display:none;");
+        var ele = document.getElementById("share");
+        ele.setAttribute("style", "display:none;");
+    }
+
+    function showWidget(msg) {
+        bShare.addEntry({
+            title: "Just Get 10",
+            url: location.href,
+            summary: msg,
+            pic: "./"
+        });
+        var ele = document.getElementById("divMessage");
+        ele.setAttribute("style", "display:block;");
+        var ele = document.getElementById("share");
+        ele.setAttribute("style", "display:block;");
+//        summary: "New challenge from the creator of 2048! Only 10% people can win this game! Play for free!",
+    }
+
+    function hideWidget() {
+        var ele = document.getElementById("divMessage");
+        ele.setAttribute("style", "display:none;");
+        var ele = document.getElementById("share");
+        ele.setAttribute("style", "display:none;");
+    }
+
+    window.onload = function () {
+        setTimeout(scrollTo, 0, 0, 0);
+    };
+    WeixinApi.ready(function (Api) {
+
+    });
+
+</script>
+
+<style type="text/css">body, canvas, div {
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    -khtml-user-select: none;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}</style>
+<script type="text/javascript"
+        src="//astyle-src.alicdn.com/app/searchweb/products/zhaohuoshenqi/lib/jquery.js"></script>
+<script type="text/javascript"
+        src="//astyle-src.alicdn.com/app/searchweb/products/zhaohuoshenqi/entry/js/entry.js"></script>
+</body>
+</html>

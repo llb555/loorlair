@@ -1,0 +1,64 @@
+{
+  "site": "cachgames.com",
+  "guides": [
+    {
+      "slugHint": "cachgames-quiz-zone-family-night",
+      "titleHint": "Turning Quiz Zone on Cachgames Games Into a 30-Minute Family Night",
+      "angle": "Supervised quiz play; roles, pacing, and follow-up conversation."
+    },
+    {
+      "slugHint": "cachgames-math-puzzle-ages-6-12",
+      "titleHint": "Browser Math and Puzzle Picks for Ages 6–12 on Cachgames Games",
+      "angle": "Number sense and spatial puzzles; screen time that does not feel like homework."
+    },
+    {
+      "slugHint": "cachgames-parent-kid-casual",
+      "titleHint": "Parent-and-Kid Casual Games That Share One Screen on Cachgames Games",
+      "angle": "Low-stress co-play; avoid chat-heavy or competitive toxicity."
+    },
+    {
+      "slugHint": "cachgames-after-school-wind-down",
+      "titleHint": "After-School Wind-Down: Calm Browser Games on Cachgames Games",
+      "angle": "Leisure and puzzle titles for decompression before homework."
+    },
+    {
+      "slugHint": "cachgames-first-visit-game-pick",
+      "titleHint": "First Visit to Cachgames Games? Start With These Three Genres",
+      "angle": "Onboarding guide for new visitors; puzzle, casual, eliminate."
+    }
+  ],
+  "industry": [
+    {
+      "slugHint": "cachgames-lightweight-puzzle-2026",
+      "titleHint": "Lightweight Puzzle Games in 2026: What Changed for Family Portals",
+      "angle": "Small bundles, faster first frame; tie to Cachgames Games catalog trends."
+    },
+    {
+      "slugHint": "cachgames-adsense-portal-checklist",
+      "titleHint": "AdSense Review Checklist for Free HTML5 Game Portals Like Cachgames Games",
+      "angle": "Policy pages, consent, ads.txt — practical pre-submission list."
+    },
+    {
+      "slugHint": "cachgames-browser-permissions-plain",
+      "titleHint": "Browser Permissions and Embedded Games: A Plain-English Guide",
+      "angle": "What players should know about iframes and licensing on Cachgames Games."
+    },
+    {
+      "slugHint": "cachgames-school-network-play",
+      "titleHint": "Playing on School Networks: What Usually Works for HTML5 Games",
+      "angle": "Restricted networks, lightweight titles, realistic expectations."
+    }
+  ],
+  "reviews": [
+    {
+      "slugHint": "cachgames-monsters-alliance-spotlight",
+      "titleHint": "Monsters Alliance: Why This Casual Title Keeps Showing Up in HOT Lists",
+      "angle": "Editorial spotlight on catalog favorite; session hooks."
+    },
+    {
+      "slugHint": "cachgames-grove-laboratory-notes",
+      "titleHint": "Grove's Laboratory: A Short Lab-Theme Browser Session Review",
+      "angle": "Casual lab puzzle mood; who it suits."
+    }
+  ]
+}

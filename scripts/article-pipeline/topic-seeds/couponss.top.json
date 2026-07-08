@@ -1,0 +1,64 @@
+{
+  "site": "couponss.top",
+  "guides": [
+    {
+      "slugHint": "couponss-agile-arcade-picks",
+      "titleHint": "Agile Arcade Picks on Couponss Games for Quick Reflex Sessions",
+      "angle": "Spotlight agile/runner titles from the catalog; timing and one-more-try habits."
+    },
+    {
+      "slugHint": "couponss-puzzle-lunch-break",
+      "titleHint": "Puzzle Tabs Worth Opening During a Lunch Break on Couponss Games",
+      "angle": "Pause-friendly puzzle games; cite real names from the site catalog only."
+    },
+    {
+      "slugHint": "couponss-shared-tablet-play",
+      "titleHint": "Shared Tablet Play: Browser Games That Hand Off Cleanly on Couponss Games",
+      "angle": "Family and shared-device tips; no accounts, no installs."
+    },
+    {
+      "slugHint": "couponss-driving-casual-rounds",
+      "titleHint": "Short Driving and Racing Rounds You Can Finish on Couponss Games",
+      "angle": "Driving category picks for 3–5 minute sessions."
+    },
+    {
+      "slugHint": "couponss-eliminate-score-chasing",
+      "titleHint": "Eliminate Games and Score Chasing Without Burning an Hour",
+      "angle": "How to set a stop rule after high-score runs on eliminate-style titles."
+    }
+  ],
+  "industry": [
+    {
+      "slugHint": "couponss-html5-no-download-trend",
+      "titleHint": "Why No-Download HTML5 Still Wins Casual Traffic in 2026",
+      "angle": "Instant play on Couponss Games vs storage-heavy apps; neutral tone."
+    },
+    {
+      "slugHint": "couponss-mobile-browser-controls",
+      "titleHint": "Mobile Browser Controls: What Actually Works for HTML5 Play",
+      "angle": "Touch targets, landscape vs portrait, when to switch devices."
+    },
+    {
+      "slugHint": "couponss-wifi-vs-cellular-loads",
+      "titleHint": "Wi-Fi vs Cellular: Where Browser Game Loads Feel Different",
+      "angle": "Practical network tips for players on Couponss Games."
+    },
+    {
+      "slugHint": "couponss-tab-memory-tips",
+      "titleHint": "Too Many Tabs Open? Keep Browser Games Responsive",
+      "angle": "Memory and tab hygiene for smoother HTML5 sessions."
+    }
+  ],
+  "reviews": [
+    {
+      "slugHint": "couponss-editors-travel-pick",
+      "titleHint": "Go to Travel Together: A Calm Browser Session Worth Revisiting",
+      "angle": "Short editorial on one featured title; mood and session length."
+    },
+    {
+      "slugHint": "couponss-featured-villa-builder",
+      "titleHint": "Let Yourself Have a Villa: Stack-and-Balance Satisfaction in the Browser",
+      "angle": "Agile stacking game review tone; mechanics without hype."
+    }
+  ]
+}

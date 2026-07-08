@@ -1,0 +1,74 @@
+{
+  "site": "funme.games",
+  "guides": [
+    {
+      "slugHint": "funme-editors-choice-how-picked",
+      "titleHint": "How Editor's Choice Articles Get Picked on Funme Games",
+      "angle": "Editorial standards: originality, on-theme, family-safe, catalog tie-ins."
+    },
+    {
+      "slugHint": "funme-genre-sampler-week",
+      "titleHint": "A One-Week Genre Sampler on Funme Games Without Install Fatigue",
+      "angle": "Rotate action, puzzle, casual, leisure across five short sessions."
+    },
+    {
+      "slugHint": "funme-browse-by-category-tips",
+      "titleHint": "Browse by Category on Funme Games: A Faster Way to Find a Session",
+      "angle": "Use category grids instead of endless scrolling."
+    },
+    {
+      "slugHint": "funme-leisure-bedtime-calm",
+      "titleHint": "Leisure Picks for Calm Evening Play on Funme Games",
+      "angle": "Low-stimulation titles before sleep; no horror or intense action."
+    },
+    {
+      "slugHint": "funme-card-solitaire-browser",
+      "titleHint": "Card and Solitaire Browser Sessions on Funme Games",
+      "angle": "Solitaire Split and card category; patience-friendly play."
+    }
+  ],
+  "industry": [
+    {
+      "slugHint": "funme-indie-html5-low-barrier",
+      "titleHint": "Indie HTML5 and Low-Barrier Publishing: Why Funme Games Stays Browser-First",
+      "angle": "Creators and players; instant distribution angle."
+    },
+    {
+      "slugHint": "funme-flash-to-html5-players",
+      "titleHint": "From Flash to HTML5: What Longtime Browser Players Should Expect",
+      "angle": "History for casual audience; modern load and mobile."
+    },
+    {
+      "slugHint": "funme-social-sharing-browser",
+      "titleHint": "Sharing Browser Game Finds Without Spamming Your Group Chat",
+      "angle": "Link hygiene and recommending Funme Games titles politely."
+    },
+    {
+      "slugHint": "funme-cloud-save-myths",
+      "titleHint": "Cloud Save and Browser Games: What Funme Games Sessions Usually Remember",
+      "angle": "Realistic expectations for casual HTML5 progress."
+    }
+  ],
+  "reviews": [
+    {
+      "slugHint": "funme-jusant-vertical-meditation",
+      "titleHint": "Jusant's Vertical Meditation: Climbing as Calm Adventure Writing",
+      "angle": "Long-form review essay; peaceful adventure tone."
+    },
+    {
+      "slugHint": "funme-sea-of-stars-pixel",
+      "titleHint": "Sea of Stars and Pixel RPG Charm: A Browser Gamer's Perspective",
+      "angle": "Retro RPG editorial for Funme Games readers."
+    },
+    {
+      "slugHint": "funme-venba-recipe-story",
+      "titleHint": "Venba's Recipe Narratives: Food, Memory, and Short-Form Story Games",
+      "angle": "Emotional review; family-safe culinary narrative."
+    },
+    {
+      "slugHint": "funme-planet-of-lana-ink",
+      "titleHint": "Planet of Lana's Painted Sci-Fi: Why Art-Led Adventures Still Land",
+      "angle": "Visual storytelling review essay."
+    }
+  ]
+}

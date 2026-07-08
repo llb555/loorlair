@@ -1,0 +1,32 @@
+{
+  "slug": "example-browser-game-guide",
+  "title": "Example: How to Pick a Browser Game in Under a Minute",
+  "excerpt": "A template JSON draft for the Node sync pipeline. Delete or replace before production.",
+  "author": "Couponss Games Editorial Team",
+  "publishedAt": "2026-06-11",
+  "updatedAt": "2026-06-11",
+  "featured": false,
+  "category": "guides",
+  "cover": {
+    "url": "https://images.pexels.com/photos/7775640/pexels-photo-7775640.jpeg?auto=compress&cs=tinysrgb&w=800&h=450&fit=crop",
+    "credit": "Photo: Pexels",
+    "alt": "Person playing a casual game on a laptop"
+  },
+  "sections": [
+    {
+      "heading": "Start with load time, not graphics",
+      "paragraphs": [
+        "Open the game detail page and press Play. If the first interactive frame appears in a few seconds on your everyday network, keep it.",
+        "Heavy bundles are not bad by default, but a portal bookmark should survive commuter Wi-Fi."
+      ]
+    },
+    {
+      "heading": "When you are done editing",
+      "paragraphs": [
+        "Run npm run sync:articles then npm run publish:articles from the project root.",
+        "For many domains, list each repo in sites.manifest.json and run npm run batch:sites."
+      ]
+    }
+  ],
+  "editorialNote": "Articles on Couponss Games are written by our editorial team for entertainment and general education. They are independent editorial content and are not required to link to a specific game on this site. Illustrations are sourced from licensed stock libraries (e.g. Unsplash, Pexels) as credited in captions."
+}

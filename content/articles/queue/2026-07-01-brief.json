@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-07-01T01:12:56.238Z",
+  "siteName": "Loot-lair Games",
+  "siteDomain": "loot-lair.com",
+  "guideCtaHeading": "Try it on Loot-lair Games today",
+  "topic": {
+    "date": "2026-07-01",
+    "category": "guides",
+    "slug": "loot-lair-one-click-genre-sampler-2026-07",
+    "titleHint": "Your Next Game Is One Click Away: A Genre Sampler on Loot-lair Games",
+    "angle": "Rotate action, puzzle, eliminate, and leisure across five short sessions without installs.",
+    "featured": false
+  },
+  "sampleGames": [
+    "Freaking Math",
+    "Happy elimination",
+    "Happy fishing",
+    "Sharp eyes and agile hands",
+    "Brick Out",
+    "Pirate legend",
+    "Street basketball",
+    "Warcraft Castle",
+    "Farm Lnvaders",
+    "Epic Hamburger"
+  ],
+  "usedPhotoIdCount": 55,
+  "instructions": [
+    "Write a unique article (not a template swap).",
+    "Cite only game names from sampleGames when mentioning catalog titles.",
+    "Run humanizer skill on full draft before register.",
+    "One family-safe cover (Pexels/Unsplash); photo ID must not be in usedPhotoIdCount list.",
+    "No gore, violence, porn, weapons, gambling, or shock imagery in text or images.",
+    "publishedAt and updatedAt must be 2026-07-01 (no future dates; not more than 400 days in the past).",
+    "Save humanized JSON to content/articles/queue/loot-lair-one-click-genre-sampler-2026-07.json",
+    "Then: node scripts/article-pipeline/daily-article.mjs register --slug=loot-lair-one-click-genre-sampler-2026-07"
+  ]
+}

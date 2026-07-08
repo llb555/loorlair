@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-06-25T00:47:12.372Z",
+  "siteName": "Loot-lair Games",
+  "siteDomain": "loot-lair.com",
+  "guideCtaHeading": "Try it on Loot-lair Games today",
+  "topic": {
+    "date": "2026-06-25",
+    "category": "industry",
+    "slug": "loot-lair-game-cdn-split-2026-06",
+    "titleHint": "Main Site vs Game CDN: How Loot-lair Games Keeps Loads Fast",
+    "angle": "Portal on loot-lair.com with embeds on games.loot-lair.com; practical expectations for first load.",
+    "featured": false
+  },
+  "sampleGames": [
+    "Super Cowboy Run",
+    "Teddy threw grenades",
+    "Build wooden tower",
+    "Go to travel together",
+    "Excellent cut the chef",
+    "Collect clothes",
+    "Pick up the money",
+    "Christmas hens",
+    "Happy jumping frog",
+    "Potatoes to take risks"
+  ],
+  "usedPhotoIdCount": 52,
+  "instructions": [
+    "Write a unique article (not a template swap).",
+    "Cite only game names from sampleGames when mentioning catalog titles.",
+    "Run humanizer skill on full draft before register.",
+    "One family-safe cover (Pexels/Unsplash); photo ID must not be in usedPhotoIdCount list.",
+    "No gore, violence, porn, weapons, gambling, or shock imagery in text or images.",
+    "publishedAt and updatedAt must be 2026-06-25 (no future dates; not more than 400 days in the past).",
+    "Save humanized JSON to content/articles/queue/loot-lair-game-cdn-split-2026-06.json",
+    "Then: node scripts/article-pipeline/daily-article.mjs register --slug=loot-lair-game-cdn-split-2026-06"
+  ]
+}

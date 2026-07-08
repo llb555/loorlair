@@ -1,0 +1,64 @@
+{
+  "site": "olgjoy.com",
+  "guides": [
+    {
+      "slugHint": "olgjoy-food-battle-friends",
+      "titleHint": "How to Win food lover Big battle With Friends on Olgjoy Games",
+      "angle": "Center control, short dashes, avoid corner dogpiles; cite catalog title."
+    },
+    {
+      "slugHint": "olgjoy-jump-ladder-timing",
+      "titleHint": "Jump the Ladder on Olgjoy Games: Timing Beats Button Mashing",
+      "angle": "Ladder climbing controls and score habits on desktop and phone."
+    },
+    {
+      "slugHint": "olgjoy-casual-party-picks",
+      "titleHint": "Casual Party Picks on Olgjoy Games for Same-Room Play",
+      "angle": "Shared screen friendly titles; turn-based or short rounds."
+    },
+    {
+      "slugHint": "olgjoy-puzzle-evening-routine",
+      "titleHint": "Evening Puzzle Routine: Three Calm Titles on Olgjoy Games",
+      "angle": "Wind-down puzzle session structure."
+    },
+    {
+      "slugHint": "olgjoy-action-warmup-rounds",
+      "titleHint": "Action Warm-Up Rounds Before a Longer Browser Session on Olgjoy Games",
+      "angle": "Short action titles as a control calibration habit."
+    }
+  ],
+  "industry": [
+    {
+      "slugHint": "olgjoy-embedded-game-licensing",
+      "titleHint": "Embedded Browser Games: Licensing Basics for Olgjoy Games Players",
+      "angle": "Who runs the frame, who made the game, where to report issues."
+    },
+    {
+      "slugHint": "olgjoy-instant-play-friction",
+      "titleHint": "Instant Play and Lower Friction: What Olgjoy Games Optimizes For",
+      "angle": "Session start time, no account walls, HTML5 delivery."
+    },
+    {
+      "slugHint": "olgjoy-old-phone-html5",
+      "titleHint": "Older Phones and HTML5 Games on Olgjoy Games: Realistic Expectations",
+      "angle": "Lightweight genres, close tabs, network tips."
+    },
+    {
+      "slugHint": "olgjoy-privacy-casual-play",
+      "titleHint": "Privacy and Casual Browser Play: What Data HTML5 Sessions Usually Need",
+      "angle": "Plain-language privacy for family audiences."
+    }
+  ],
+  "reviews": [
+    {
+      "slugHint": "olgjoy-skiing-challenge-notes",
+      "titleHint": "The big challenge of skiing: A Featured Slopes Session on Olgjoy Games",
+      "angle": "Featured driving/sports tone; session length and difficulty curve."
+    },
+    {
+      "slugHint": "olgjoy-golf-garden-mood",
+      "titleHint": "Golf Garden on Olgjoy Games: When a Short Sports Tab Beats a Full Sim",
+      "angle": "Casual sports editorial."
+    }
+  ]
+}

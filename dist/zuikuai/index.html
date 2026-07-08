@@ -1,0 +1,81 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>最快大脑</title>
+    <link rel="icon" type="image/GIF" href="res/favicon.ico">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="full-screen" content="yes">
+    <meta name="screen-orientation" content="portrait">
+    <meta name="x5-fullscreen" content="true">
+    <meta name="360-fullscreen" content="true">
+    <style>
+        body, canvas, div {
+            -moz-user-select: none;
+            -webkit-user-select: none;
+            -ms-user-select: none;
+            -khtml-user-select: none;
+            -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+        }
+    </style>
+    <meta name="viewport" content="user-scalable=no,maximum-scale=1.0,initial-scale=1.0">
+</head>
+<body style="padding: 0px; margin: 0px; background: rgb(0, 0, 0); border-width: 0px; border-style: initial; border-color: initial;">
+<div id="Cocos2dGameContainer"
+     style="width: 360px; height: 640px; margin: 0px auto; position: relative; overflow: hidden;">
+    <canvas id="gameCanvas" width="360" height="640" class="gameCanvas" tabindex="99"
+            style="background-color: black; outline: none; width: 360px; height: 640px;"></canvas>
+</div>
+<script src="game.min.js"></script>
+<div style="font-family: Helvetica; position: absolute; left: -100px; top: -100px; line-height: normal; font-size: 26.25px;"></div>
+<style type="text/css">body, canvas, div {
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    -khtml-user-select: none;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}</style>
+<script src="WeixinApi.js"></script>
+
+<script type="text/javascript">
+
+    window.wxData = {
+        "appId": "", // 服务号可以填写appId
+        "imgUrl": 'http://mathfast.sinaapp.com/Icon.png',
+        "link": 'http://mathfast.sinaapp.com',
+        "desc": "最近微信刷屏的游戏，最快大脑，快来感受下吧",
+        "title": "最近微信刷屏的游戏，最快大脑，快来感受下吧"
+    };
+    window.wxFriend = {
+        "appId": "", // 服务号可以填写appId
+        "imgUrl": 'http://mathfast.sinaapp.com/Icon.png',
+        "link": 'http://mathfast.sinaapp.com',
+        "desc": '最近微信刷屏的游戏，最快大脑，快来感受下吧',
+        "title": "最近微信刷屏的游戏《最快大脑》，快来感受下吧"
+    };
+
+    WeixinApi.ready(function (Api) {
+        var wxCallbacks = {
+            ready: function () {
+            },
+            cancel: function (resp) {
+            },
+            fail: function (resp) {
+            },
+            confirm: function (resp) {
+            },
+            all: function (resp) {
+            }
+        };
+        Api.shareToFriend(wxFriend, wxCallbacks);
+        Api.shareToTimeline(wxData, wxCallbacks);
+        Api.shareToWeibo(wxData, wxCallbacks);
+    });
+
+</script>
+
+<script type="text/javascript"
+        src="//astyle-src.alicdn.com/app/searchweb/products/zhaohuoshenqi/lib/jquery.js"></script>
+<script type="text/javascript"
+        src="//astyle-src.alicdn.com/app/searchweb/products/zhaohuoshenqi/entry/js/entry.js"></script>
+</body>
+</html>
